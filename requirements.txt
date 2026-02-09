@@ -1,0 +1,8 @@
+streamlit
+pandas
+python-dotenv
+google-genai
+# openai (비용 효율화를 위해 선택 사항으로 변경)
+# anthropic (비용 효율화를 위해 선택 사항으로 변경)
+duckduckgo-search
+yfinance

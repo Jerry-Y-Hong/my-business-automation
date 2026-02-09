@@ -1,0 +1,18 @@
+# Security
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# MCP Data
+data/vector_db/*.json
+data/raw/*
+
+# Streamlit
+.streamlit/
